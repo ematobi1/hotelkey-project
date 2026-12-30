@@ -18,7 +18,7 @@
     "@fastify/rate-limit": "^9.0.0",
     "@fastify/swagger": "^8.14.0",
     "@fastify/swagger-ui": "^4.0.0",
-    "@grpc/grpc-js": "^1.10.0",
+    "@grpc/grpc-js": "^1.14.6",
     "@hotel-key/config": "workspace:*",
     "@hotel-key/logger": "workspace:*",
     "@hotel-key/types": "workspace:*",
